@@ -1,3 +1,4 @@
+export const dynamic = "force-dynamic";
 async function getTime() {
   return new Date().toLocaleTimeString();
 }
